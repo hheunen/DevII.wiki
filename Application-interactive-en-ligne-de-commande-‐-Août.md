@@ -22,7 +22,9 @@ Client et le préstataire est M. Smithee
 Le logiciel est destiné à M. Smithee. Il sera le seul usager de cette application. 
 
 ### 6. Demandes fonctionnelles
-L'application offre la même utilisation peu importe les compétences que l'on a, que l'on soit amateur ou professionnel.
+* Extraction et stockage des métadonnées : Le script doit parcourir un répertoire et extraire les métadonnées de chaque fichier.  
+* Surveillance des évènements : Surveiller le répertoire en question.  
+* Interface utilisateur: interface en ligne de commande.  
 
 ### 7. Contraintes
 * Langage de Développement : Le développement doit être réalisé en Python 3 pour garantir la compatibilité avec les préférences du client et faciliter la maintenance future.
