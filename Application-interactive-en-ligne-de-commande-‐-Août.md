@@ -1,24 +1,25 @@
 # Application interactive en ligne de commande - Août
 
-## 1. Introduction
 
-### 1.1 Contexte
+### 1 Présentation du client
 
-Mes amis et moi utilisons déjà l'application Trycount mais je me suis rendu compte qu'elle n'était pas vraiment personnalisable dans le sens ou elle ne s'adapte pas à mes besoins et en plus il y a des pubs sur l'application. Je me suis donc lancé dans ce projet pour faire mon propre Trycount. Cette application permettra la gestion de dépense dans un groupe de personnes avec la possibilité d'ajouter de nouvelles personnes, d'ajouter ou supprimer des dépenses,... Mon programme a été soigneusement conçu pour être accessible à un large public, aussi bien aux non-professionnels qu'aux experts.
+M. Smithee travaille pour une entreprise de comptabilité en tant que gestionnaire informatique.
+Le travail de M. Smithee  permet à ses client de déposer leurs factures justificatis sur un système de fichier en ligne.
 
-### 1.2 Objectif
+### 2 Présentation du projet
 
-L'objectif principal de ce projet est de développer une application interactive en ligne de commande en Python 3, destinée à surveiller un répertoire de fichiers pour un gestionnaire informatique dans une entreprise de comptabilité.
+M. Smithee aimerait automatiser son système afin simplifier la vie de ses employeurs. il souhaiterait qu'il y ai une application qui permettrait de monitorer/surveiller les différents fichiers de facturation afin de pouvoir en extraire plus facilement les différentes données. Ainsi ses employeurs pourront être notifiés des modifications et ajout sur ce système de fichier..
 
-## 2. Rôles Utilisateurs
 
-### 2.1 Description des Rôles
+### 3 Objectif du client  
+  
+L'objectif est donc d'automatiser la lecture des fichiers, et de surveiller le contenu du répertoire où se situe les dits fichier.  Que ce soit la suppression, l'ajout, ou la modification de ses fichiers.
 
-#### 2.1.1 Administrateur
-L'administrateur développera en collaboration avec le(s) client(s) le programme, il s'occupera de la gestion du projet et aura un accès complet à toutes les fonctionnalités de l'application.
+### 4 Intervenants  
+Client et le préstataire est M. Smithee
 
-#### 2.1.2 Amateur
-L'amateur est un utilisateur non-professionnel ou novice qui souhaite interagir avec le programme. Il peut donc l'utiliser comme un utilisateur lambda.
+### 5 Cible / Utilisateurs
+Le logiciel est destiné à M. Smithee. Il sera le seul usager de cette application. 
 
 #### 2.1.3 Professionnel
 L'application offre la même utilisation peu importe les compétences que l'on a, que l'on soit amateur ou professionnel.
