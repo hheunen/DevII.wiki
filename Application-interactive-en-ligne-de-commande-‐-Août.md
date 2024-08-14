@@ -35,11 +35,11 @@ L'application offre la même utilisation peu importe les compétences que l'on a
 * Ergonomie : Une attention particulière doit être accordée à la simplicité et à l’efficacité de l’interface en ligne de commande. L’interface doit permettre une utilisation intuitive et une gestion facile des options et des arguments.
 
 
-### 10. Planification
+### 9. Planification
 Le projet durera 1 semaine avec une démonstration de l'avancement tous les jours.
 
 
-### 11. Prototype / MVP    
+### 10. Prototype / MVP    
 Première Itération (MVP): La première itération se concentrera sur le développement d'un script de base qui :   
 
 * Parcourt un répertoire spécifié pour extraire et afficher les métadonnées des fichiers.  
