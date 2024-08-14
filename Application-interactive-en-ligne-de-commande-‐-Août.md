@@ -1,4 +1,4 @@
-# Projet trcount
+# Application interactive en ligne de commande - Août
 
 ## 1. Introduction
 
