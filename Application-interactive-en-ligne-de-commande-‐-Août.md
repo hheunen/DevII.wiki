@@ -30,16 +30,13 @@ Des mécanismes de collecte de retours utilisateurs seront mis en place pour cha
 
 ### 8. Charte graphique / ergonomie
 
-Le PMV pour notre projet comprend :
-
-- Extraction et Stockage des Métadonnées
-- Surveillance en Temps Réel
-- Gestion des Événements
-- Interface Utilisateur
+* Charte graphique : Aucune exigence spécifique en matière de design n’est requise.  
+* Ergonomie : Une attention particulière doit être accordée à la simplicité et à l’efficacité de l’interface en ligne de commande. L’interface doit   
+  permettre une utilisation intuitive et une gestion facile des options et des arguments.
 
 
 ### 10. Planification
-Le projet sera développé en utilisant le langage de programmation Python.
+Le projet durera 1 semaine avec une démonstration de l'avancement tous les jours.
 
 
 ### 11. Prototype / MVP    
