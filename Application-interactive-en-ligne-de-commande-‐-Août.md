@@ -32,7 +32,7 @@ Des mécanismes de collecte de retours utilisateurs seront mis en place pour cha
 
 * Charte graphique : Aucune exigence spécifique en matière de design n’est requise.  
 * Ergonomie : Une attention particulière doit être accordée à la simplicité et à l’efficacité de l’interface en ligne de commande. L’interface doit   
-  permettre une utilisation intuitive et une gestion facile des options et des arguments.
+permettre une utilisation intuitive et une gestion facile des options et des arguments.
 
 
 ### 10. Planification
