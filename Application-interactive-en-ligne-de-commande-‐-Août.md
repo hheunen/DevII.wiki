@@ -25,7 +25,8 @@ Le logiciel est destiné à M. Smithee. Il sera le seul usager de cette applicat
 L'application offre la même utilisation peu importe les compétences que l'on a, que l'on soit amateur ou professionnel.
 
 ### 7. Contraintes
-Des mécanismes de collecte de retours utilisateurs seront mis en place pour chaque type d'utilisateur afin d'améliorer constamment l'expérience de l'application en fonction des besoins et des suggestions des utilisateurs.
+* Langage de Développement : Le développement doit être réalisé en Python 3 pour garantir la compatibilité avec les préférences du client et faciliter la maintenance future.
+* Code Source : Le code doit être conforme aux bonnes pratiques de développement, avec une documentation complète incluant des commentaires descriptifs, des spécifications des méthodes (pré/post conditions), et un guide de l'utilisateur.
 
 
 ### 8. Charte graphique / ergonomie
