@@ -69,7 +69,11 @@ Cette spécification de projet définit les exigences pour une application de su
 
 
 ## 11. Prototype / MVP  
-* Première Itération (MVP): La première itération se concentrera sur le développement d'un script de base qui :
+Première Itération (MVP): La première itération se concentrera sur le développement d'un script de base qui : 
+     1. Parcourt un répertoire spécifié pour extraire et afficher les métadonnées des fichiers.
+     2. Surveille les événements de création, suppression et modification des fichiers dans ce répertoire.
+     3. Enregistre les événements dans un fichier de log.
+
 
 ***
 
