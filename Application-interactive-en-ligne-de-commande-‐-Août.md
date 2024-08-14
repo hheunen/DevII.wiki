@@ -8,8 +8,7 @@ Mes amis et moi utilisons déjà l'application Trycount mais je me suis rendu co
 
 ### 1.2 Objectif
 
-L'objectif est de créer une application en Python capable de répondre aux attentes d'un Trycount fonctionnel et complet. L'application devra offrir la possibilité d'ajouter ou supprimer des gens et des achats et de les afficher.
-Le programme devra être facile à utiliser pour le plus grands nombres de gens possibles.
+L'objectif principal de ce projet est de développer une application interactive en ligne de commande en Python 3, destinée à surveiller un répertoire de fichiers pour un gestionnaire informatique dans une entreprise de comptabilité.
 
 ## 2. Rôles Utilisateurs
 
