@@ -31,12 +31,10 @@ Des mécanismes de collecte de retours utilisateurs seront mis en place pour cha
 
 Le PMV pour notre projet comprend :
 
-- Ajouter des participants
-- Pouvoir les supprimer et les voir
-- Ajouter des payements entre participants
-- Pouvoir les supprimer et les voir
-- Afficher les remboursements à faire
-- Afficher les équilibres pour chaque participants
+- Extraction et Stockage des Métadonnées
+- Surveillance en Temps Réel
+- Gestion des Événements
+- Interface Utilisateur
 
 
 ## 4. Langage de Programmation
@@ -65,7 +63,7 @@ L'application doit être compatible avec les systèmes d'exploitation courants (
 Je prévois de collaborer avec mes amis, en récoltant des avis pour améliorer le programme. Mon objectif est de développer un programme que tout le monde peut utiliser facilement et sans problèmes.
 
 ## 8. Conclusion
-Cette spécification de projet définit les exigences pour un Trycount. Le PMV inclut les fonctionnalités de base d'un Trycount. Le projet sera réalisé sur une période de 7 semaines, en suivants une méthodologie agile pour plus de flexibilité.
+Cette spécification de projet définit les exigences pour une application de surveillance/monitoring de ces fichiers. Le PMV inclut les fonctionnalités de base demandées. Le projet sera réalisé sur une période de 1 semaine, en suivants une méthodologie agile pour plus de flexibilité.
 
 ***
 
