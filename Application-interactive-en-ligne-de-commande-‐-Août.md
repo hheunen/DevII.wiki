@@ -63,7 +63,13 @@ L'application doit être compatible avec les systèmes d'exploitation courants (
 Je prévois de collaborer avec mes amis, en récoltant des avis pour améliorer le programme. Mon objectif est de développer un programme que tout le monde peut utiliser facilement et sans problèmes.
 
 ## 8. Conclusion
-Cette spécification de projet définit les exigences pour une application de surveillance/monitoring de ces fichiers. Le PMV inclut les fonctionnalités de base demandées. Le projet sera réalisé sur une période de 1 semaine, en suivants une méthodologie agile pour plus de flexibilité.
+Cette spécification de projet définit les exigences pour une application de surveillance/monitoring de ces fichiers. Le PMV inclut les fonctionnalités de base demandées. Le projet sera réalisé sur une période de 1 semaine, en suivants une méthodologie agile pour plus de flexibilité.  
+
+
+
+
+## 11. Prototype / MVP  
+* Première Itération (MVP): La première itération se concentrera sur le développement d'un script de base qui :
 
 ***
 
