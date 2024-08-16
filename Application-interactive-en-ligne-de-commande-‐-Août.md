@@ -1,5 +1,10 @@
 # Application interactive en ligne de commande - Août
 
+## lien vidéo : 
+
+https://ephec-my.sharepoint.com/:v:/g/personal/he201899_students_ephec_be/EXi4Mlzc1sZElfIZZM4d1ToBdU1KNw4Czrt59UUgx-Kslw
+
+## Cahier des Charges
 
 ### 1. Présentation du client
 
